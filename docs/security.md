@@ -1,9 +1,11 @@
 # Security
 
+To report a vulnerability, see the [security policy](https://github.com/tanya-ok/health-harbor/blob/main/SECURITY.md).
+
 What leaves the phone:
 
 - Daily totals for the types you selected, with their dates. Nothing else: no raw samples, no timestamps of single events, no device names, no identifiers.
-- Destination: only the receiver address you type into the app. The app talks to that address only: one call to upload and one to pair. It does not follow redirects: an answer with a redirect counts as a failed send and the days stay queued.
+- Destination: only the receiver address you type into the app. The app talks to that address only: one call to upload and one to pair. It does not follow redirects: an answer with a redirect counts as a failed send and the days stay queued. Tests check this against a loopback server for both calls.
 
 **More types means more sensitive data.** With the default four types, a leak shows sleep, steps and heart numbers. With everything switched on it also shows cycle data, blood glucose, heart rhythm findings, blood pressure, weight, alcohol and nutrition. Daily totals are less detailed than raw samples, but they are still health data about one person. Points to keep in mind:
 

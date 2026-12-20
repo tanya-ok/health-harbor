@@ -49,6 +49,7 @@ The receiver speaks plain HTTP. Put an HTTPS proxy or a VPN between the phone an
 | [Architecture](docs/architecture.md) | Components, data locations, pairing and upload diagrams |
 | [Data types](docs/data-types.md) | Every supported type, its unit and what is not supported |
 | [Security](docs/security.md) | What leaves the phone, the device key, known gaps |
+| [Security policy](SECURITY.md) | How to report a vulnerability |
 | [Apple limits](docs/limits.md) | What iOS and HealthKit do not allow |
 | [Receiver API](docs/api.md) | Endpoints, signature format and pairing |
 | [Development](docs/development.md) | Tests, layout and how to add a type |

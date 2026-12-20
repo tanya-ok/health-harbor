@@ -40,8 +40,8 @@ flowchart LR
 
 | Part | Where the code is | What it holds |
 |---|---|---|
-| App | `ios/HealthHarbor/` | Screens, the Secure Enclave key, the network calls |
-| Core package | `ios/HarborCore/` | Catalog, aggregation, payload, queue, signing, the sync run |
+| App | `ios/HealthHarbor/` | Screens, the Secure Enclave key, the receiver address and the calls to it |
+| Core package | `ios/HarborCore/` | Catalog, aggregation, payload, queue, signing, the sync run, the HTTP call with redirects refused |
 | Receiver | `receiver/health_harbor_receiver/` | HTTP server, signature check, validation, SQLite storage |
 | Catalog | `metrics.json` on both sides | The list of supported types, their units and ranges |
 
